@@ -1,0 +1,371 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F2E5C6;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #3B010B;
+    color: #F2E5C6;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+header p {
+    color: #F2D9A0;
+}
+
+nav {
+    background-color: #560B18;
+    padding: 18px 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: #F2E5C6;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+nav a:hover {
+    color: #F2D9A0;
+}
+
+section {
+    background-color: #FFF9EF;
+    width: 85%;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #F2D9A0;
+}
+
+section h2 {
+    color: #75162D;
+    border-bottom: 2px solid #F2D9A0;
+    padding-bottom: 12px;
+}
+
+section p {
+    line-height: 1.7;
+    color: #333333;
+}
+
+li {
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+.achievement-card {
+    background-color: #F2E5C6;
+    border: 1px solid #F2D9A0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.achievement-card img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    display: block;
+    background-color: #FFFFFF;
+}
+
+.achievement-info {
+    padding: 15px;
+}
+
+.achievement-info h3 {
+    color: #75162D;
+}
+
+.achievement-info p {
+    color: #333333;
+}
+
+a {
+    transition: 0.3s;
+}
+
+footer {
+    background-color: #3B010B;
+    color: #F2E5C6;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    section {
+        width: 92%;
+        padding: 20px;
+        margin: 18px auto;
+    }
+
+    .achievement-card img {
+        max-height: 250px;
+    }
+}
+
+
+.profile-picture {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 4px solid #75162D;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+
+body {
+    background-color: #F2E5C6 !important;
+    color: #333333 !important;
+}
+
+header {
+    background-color: #3B010B !important;
+    color: #F2E5C6 !important;
+}
+
+header p {
+    color: #F2D9A0 !important;
+}
+
+nav {
+    background-color: #560B18 !important;
+}
+
+nav a {
+    color: #F2E5C6 !important;
+}
+
+section {
+    background-color: #FFF9EF !important;
+    border: 1px solid #F2D9A0 !important;
+}
+
+section h2 {
+    color: #75162D !important;
+    border-bottom: 2px solid #F2D9A0 !important;
+}
+
+section p,
+section li {
+    color: #333333 !important;
+}
+
+.achievement-card {
+    background-color: #F2E5C6 !important;
+    border: 1px solid #F2D9A0 !important;
+}
+
+.achievement-info h3 {
+    color: #75162D !important;
+}
+
+footer {
+    background-color: #3B010B !important;
+    color: #F2E5C6 !important;
+}
+
+
+.achievement-card {
+    background-color: #F2E5C6;
+    border: 1px solid #F2D9A0;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.achievement-card img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    display: block;
+    background-color: #FFFFFF;
+}
+
+.achievement-info {
+    padding: 18px;
+}
+
+.achievement-info h3 {
+    color: #75162D;
+}
+
+
+
+nav a {
+    transition: all 0.3s ease;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: #75162D;
+    color: #F2D9A0;
+    transform: translateY(-2px);
+}
+
+
+
+section {
+    margin: 30px auto;
+    padding: 28px;
+    border-radius: 14px;
+}
+
+section h2 {
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+}
+
+
+
+footer {
+    background-color: #3B010B;
+    color: #F2E5C6;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    border-top: 3px solid #75162D;
+}
+
+footer p {
+    color: #F2D9A0;
+    line-height: 1.6;
+}
+
+
+@media screen and (max-width: 600px) {
+    section {
+        width: 92%;
+        padding: 20px;
+        margin: 22px auto;
+    }
+
+    .achievement-card img {
+        max-height: 250px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+}
+
+
+.hobby-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.hobby {
+    width: 200px;
+    text-align: center;
+}
+
+.hobby img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.hobby h3 {
+    color: #555555;
+    margin-top: 10px;
+}
+
+
+@media (max-width: 600px) {
+    .hobby {
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+
+.hobby img {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.hobby img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+radius: 10px;
+}
+
+.hobby h3 {
+    color: #555555;
+    margin-top: 10px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    .hobby {
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+
+/* Hobby Image Enhancements */
+
+.hobby img {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Zoom Effect */
+
+.hobby img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
